@@ -133,7 +133,7 @@ export const MARKETS = {
 export const SPORT = {
   title: "SPORT · ABU DHABI",
   lines: [
-    "F1: Norris leads a McLaren 1–2 in the finale; champion Antonelli third late on.",
+    "F1: Verstappen beat Piastri on the penultimate lap; Antonelli third, Russell third overall.",
     "F2: Alex Dunne is champion; Ugochukwu won the finale.",
   ],
   source: "Crash.net live · Reuters",
